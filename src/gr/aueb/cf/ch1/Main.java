@@ -1,7 +1,5 @@
 package gr.aueb.cf.ch1;
 
-import java.util.WeakHashMap;
-
 public class Main {
     public static void main(String[] args) {
         System.out.println("Hello Coding Factory!");
